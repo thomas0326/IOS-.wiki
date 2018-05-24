@@ -8,5 +8,5 @@ UITapGestureRecognizer *tap = [[UITapGestureRecognizer alloc] initWithTarget:sel
     
     UITapGestureRecognizer *doubleTap = [[UITapGestureRecognizer alloc] initWithTarget:self action:@selector(doubleClick)];
     doubleTap.numberOfTapsRequired = 2;
-    [tap requireGestureRecognizerToFail:doubleTap];
+    ## **[tap requireGestureRecognizerToFail:doubleTap];**
     [self.view addGestureRecognizer:doubleTap];
